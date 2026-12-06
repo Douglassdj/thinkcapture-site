@@ -230,10 +230,10 @@
 
 <main class="documento">
   <h1>Política de Privacidade</h1>
-  <p class="sub">Think Capture · em vigor desde 18 de setembro de 2026 · atualizada em 26 de novembro de 2026</p>
+  <p class="sub">Think Capture · em vigor desde 18 de setembro de 2026 · atualizada em 6 de dezembro de 2026</p>
 
   <div class="cartao">
-    <p><strong>Em uma frase:</strong> o Think Capture guarda o que você escreve nele - pensamentos, tarefas, hábitos, ideias - para que você os reencontre em qualquer aparelho. Não vendemos, não anunciamos e o aplicativo não rastreia você. O site só conta visitas, e só se você aceitar. O áudio da sua voz nunca é gravado nem enviado. A ajuda da inteligência artificial só existe se você ligar, e não é usada para treinar a IA. Você apaga tudo quando quiser, de dentro do aplicativo.</p>
+    <p><strong>Em uma frase:</strong> o Think Capture guarda o que você escreve nele - pensamentos, tarefas, hábitos, ideias - para que você os reencontre em qualquer aparelho. Não vendemos, não anunciamos e não seguimos você por outros apps e sites. O aplicativo mede como ele é usado (que telas você abre, o que organiza), nunca o que você escreve, para sabermos o que melhorar. O site só conta visitas, e só se você aceitar. O áudio da sua voz nunca é gravado nem enviado. A ajuda da inteligência artificial só existe se você ligar, e não é usada para treinar a IA. Você apaga tudo quando quiser, de dentro do aplicativo.</p>
   </div>
 
   <h2>1. Quem é responsável</h2>
@@ -253,9 +253,10 @@
     <tr><td>A sua assinatura do Think Pro: o plano, a validade, se a renovação está ligada, a loja (Google Play ou App Store) e o comprovante de compra que a loja nos entrega. Nunca recebemos o número do seu cartão</td><td>Liberar o Think Pro, saber quando ele acaba e avisar se a renovação falhar</td><td>Execução do contrato</td></tr>
     <tr><td>Uso da Ajuda do Kiro: o dia de cada uso e o tamanho da conversa com a IA (sem o texto)</td><td>Contar a vez da semana do plano Grátis e controlar o custo do serviço</td><td>Execução do contrato</td></tr>
     <tr><td>Eventos da agenda do celular (opcional): o título, o dia e a hora dos eventos que você escolhe importar, e um código de cada um, para não importar o mesmo duas vezes</td><td>Trazer compromissos da sua agenda para a caixa de entrada, como pensamentos. O aplicativo só lê a agenda depois da sua permissão, e a leitura acontece no próprio aparelho: vão para o servidor apenas os eventos que você importa. No plano Pro, se você ligar, os eventos novos chegam sozinhos. Você desconecta a agenda quando quiser, em Perfil</td><td>Consentimento</td></tr>
+    <tr><td>Dados de uso do aplicativo: as telas abertas e o que foi feito nelas (capturar, organizar, concluir, registrar um hábito), com contagens, tipos e durações; o modelo do aparelho, o sistema, a versão do aplicativo, o idioma, o fuso horário e a cidade aproximada. <strong>Nunca o que você escreve</strong></td><td>Entender como o aplicativo é usado e o que melhorar (veja a seção 7)</td><td>Legítimo interesse</td></tr>
     <tr><td>Datas de criação, alteração, conclusão e exclusão de cada item</td><td>Ordenar, filtrar, contar sequências e permitir o "desfazer"</td><td>Execução do contrato</td></tr>
   </table>
-  <p>Não coletamos localização, contatos, dados de saúde, dados do seu cartão nem qualquer informação além do que você mesmo digita ou escolhe, dos eventos da agenda que você importa e do registro da sua assinatura descrito acima.</p>
+  <p>Não coletamos a sua localização exata (só a cidade aproximada, descrita na seção 7), contatos, dados de saúde, dados do seu cartão nem qualquer informação além do que você mesmo digita ou escolhe, dos eventos da agenda que você importa, do registro da sua assinatura e dos dados de uso descritos acima.</p>
 
   <h2>3. A sua voz não é gravada</h2>
   <p>Quando você fala em vez de escrever, o reconhecimento de fala acontece <strong>no próprio aparelho</strong>, pelo serviço do sistema (Apple ou Google). O Think Capture recebe só o texto reconhecido, que você revisa antes de guardar. O áudio não é gravado, não é salvo e não sai do aparelho. A foto de perfil é enviada sem os metadados de câmera (EXIF), como a localização de onde foi tirada.</p>
@@ -282,12 +283,22 @@
     <li><strong>Google</strong> - só se você escolher "Continuar com Google"; o Google nos entrega nome, e-mail e identificador, nada mais.</li>
     <li><strong>Anthropic</strong> - só se você ligar a Ajuda do Kiro; recebe o texto dos pensamentos da caixa de entrada para sugerir como organizá-los (veja a seção 4).</li>
     <li><strong>Apple ou Google</strong>, no seu aparelho - reconhecimento de fala e entrega das notificações, as locais e as que saem do nosso servidor. As do servidor levam só um texto curto e geral (por exemplo, "Seu teste acaba em 2 dias"); <strong>nunca o conteúdo dos seus pensamentos</strong>.</li>
+    <li><strong>PostHog</strong> - recebe os dados de uso do aplicativo, sem o que você escreve, para medirmos o que funciona (veja a seção 7).</li>
     <li><strong>Google Analytics</strong>, só neste site e só se você aceitar - para contar as visitas (veja a seção 7).</li>
   </ul>
   <p>Podemos ainda compartilhar dados quando a lei exigir ou para proteger direitos, com a menor extensão necessária.</p>
 
-  <h2 id="medicao">7. O aplicativo não rastreia; o site conta visitas</h2>
-  <p><strong>No aplicativo</strong> não há anúncios, cookies nem ferramentas de análise de comportamento, e nada é enviado a redes de publicidade. Os erros do aplicativo não são enviados a serviços de terceiros.</p>
+  <h2 id="medicao">7. Como medimos o uso do aplicativo e do site</h2>
+  <p><strong>No aplicativo</strong> não há anúncios nem cookies, nada é enviado a redes de publicidade e não seguimos você por outros apps e sites. Para saber o que funciona e o que melhorar, medimos como o aplicativo é usado, com a PostHog, Inc., empresa dos Estados Unidos que guarda esses dados para nós (uma transferência internacional nos termos da LGPD).</p>
+  <ul>
+    <li><strong>O que vai:</strong> as telas que você abre e o que faz nelas, como capturar um pensamento, organizar, concluir uma tarefa, registrar um hábito, ligar um lembrete ou assinar o Think Pro. Vão só o tipo, a quantidade, o tempo e de onde veio (por exemplo: "pensamento capturado, por voz, curto, com lembrete"). Junto, a sua conta é descrita do jeito que você a montou: o plano, o tema, o idioma, se as notificações estão permitidas, os horários dos avisos do dia, as respostas do primeiro acesso, o sexo e a faixa de idade (nunca a data de nascimento) e quantos hábitos, tarefas e anotações você tem.</li>
+    <li><strong>Do servidor:</strong> o que acontece com o aplicativo fechado também é contado do mesmo jeito: uma renovação ou um cancelamento da assinatura, uma notificação entregue e, uma vez por dia, se cada hábito e cada tarefa do dia anterior foi feito, sem o nome deles.</li>
+    <li><strong>O que nunca vai:</strong> o texto dos seus pensamentos, tarefas, hábitos, anotações, lembretes ou reflexões, o seu nome, o seu e-mail, a sua foto e gravações da tela. Você é identificado só pelo código da sua conta.</li>
+    <li><strong>Onde você está:</strong> a cidade aproximada (com a região, o país e o CEP genérico da cidade) é calculada a partir do endereço de internet (IP) do aparelho no momento do envio. O IP em si é descartado e não fica guardado.</li>
+    <li><strong>Por quanto tempo:</strong> enquanto a sua conta existir. Quando você exclui a conta, apagamos também esses dados de uso.</li>
+    <li><strong>Base legal e oposição:</strong> o nosso legítimo interesse em melhorar o aplicativo, com o mínimo de dados para isso. Se você não quiser que o seu uso seja medido, escreva para <a href="mailto:suporte@thinkcaptured.com.br">suporte@thinkcaptured.com.br</a> e apagamos os seus dados de uso.</li>
+  </ul>
+  <p>Os erros do aplicativo não são enviados a serviços de terceiros.</p>
   <p><strong>Neste site</strong> (thinkcaptured.com.br) usamos o Google Analytics, pelo Google Tag Manager, só para saber quantas pessoas visitam as páginas: quais páginas foram vistas, de onde a visita veio, o tipo de aparelho e a cidade aproximada. Não usamos isso para anúncios nem para identificar você. Os cookies de análise só são gravados se você tocar em "Aceitar" no aviso de cookies; até lá, nenhum é gravado, e o Google pode receber apenas um sinal anônimo de que a página foi aberta, sem cookie. A base legal é o seu consentimento, e você pode mudar de ideia a qualquer momento:</p>
   <p><button type="button" onclick="window.mostrarAvisoDeCookies && window.mostrarAvisoDeCookies()" style="font: inherit; font-weight: 600; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--linha); background: transparent; color: var(--texto); cursor: pointer;">Rever minha escolha de cookies</button></p>
 
@@ -297,7 +308,7 @@
   <p>Os lembretes em que você ligar "Tocar como alarme" usam o alarme do sistema: no Android acendem a tela por cima do bloqueio, e no iPhone (iOS 26 ou mais novo) usam o despertador do Relógio. Na tela do alarme aparece o texto do lembrete, porque é para isso que ele serve. No Android, o aparelho guarda os alarmes marcados, cifrados, para refazê-los se o celular religar; eles saem quando você sai da conta.</p>
 
   <h2>9. Por quanto tempo guardamos</h2>
-  <p>Enquanto a sua conta existir. Itens que você exclui no aplicativo são apagados na hora, sem volta. Quando você exclui a conta, todos os seus dados - conta, perfil, foto e tudo o que escreveu - são apagados dos nossos sistemas. Cópias de segurança do provedor podem manter os dados por um período limitado antes de expirarem.</p>
+  <p>Enquanto a sua conta existir. Itens que você exclui no aplicativo são apagados na hora, sem volta. Quando você exclui a conta, todos os seus dados - conta, perfil, foto, tudo o que escreveu e os dados de uso - são apagados dos nossos sistemas. Cópias de segurança do provedor podem manter os dados por um período limitado antes de expirarem.</p>
 
   <h2>10. Os seus direitos</h2>
   <p>Pela LGPD, você pode a qualquer momento: confirmar se tratamos os seus dados, acessá-los, corrigi-los, pedir a exclusão, pedir a portabilidade e revogar consentimentos. No aplicativo:</p>
